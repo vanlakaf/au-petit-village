@@ -1,59 +1,63 @@
-# AuPetitVillage
+# Au petit village
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+Application web Angular de présentation de figurines artisanales.
 
-## Development server
+## Technologies
+- Angular standalone
+- TypeScript
+- Angular Router
+- RxJS
+- Signals
+- SCSS
+- JSON
 
-To start a local development server, run:
+## Installation
 
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Prérequis : Node.js et npm.
 
 ```bash
-ng generate --help
+npm install
+npm start
 ```
 
-## Building
+Application : http://localhost:4200
 
-To build the project run:
+## Compilation
 
 ```bash
-ng build
+npm run build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Structure
+- core/models : modèles de données
+- core/services : accès aux données
+- core/store : gestion d'état
+- shared/components : composants réutilisables
+- shared/pipes : recherche et tri
+- features : pages de l'application
 
-## Running unit tests
+## Personnalisation
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Logo :
+public/assets/images/logo.svg
+Dimensions prévues : 153 x 15 pixels.
 
-```bash
-ng test
-```
+Favicon :
+public/assets/images/favicon.svg
+Dimensions prévues : 72 x 72 pixels.
 
-## Running end-to-end tests
+Polices :
+public/assets/fonts/BubbleboddyNeue.ttf
+public/assets/fonts/Comfortaa-Variable.ttf
 
-For end-to-end (e2e) testing, run:
+Produits :
+public/assets/data/products.json
 
-```bash
-ng e2e
-```
+Photographies :
+public/assets/images/products/
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Le formulaire de contact prépare un email via le logiciel
+de messagerie. Aucun serveur d'envoi n'est configuré.
 
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Les personnages et l'univers Astérix sont la propriété
+de leurs ayants droit. Projet non affilié officiellement.

@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "slug": "asterix",
+    "name": "Astérix",
+    "description": "Le célèbre petit guerrier gaulois ! Toujours prêt à défendre son village et à résister aux Romains grâce à la potion magique. Une figurine artisanale réalisée avec soin.",
+    "price": 39.90,
+    "image": "/assets/images/products/asterix.svg",
+    "category": "Les Gaulois",
+    "dimensions": "12 cm",
+    "handmade": true
+  },
+  {
+    "id": 2,
+    "slug": "obelix",
+    "name": "Obélix",
+    "description": "Le livreur de menhirs préféré des Gaulois ! Une figurine représentant le personnage le plus costaud du village.",
+    "price": 49.90,
+    "image": "/assets/images/products/obelix.svg",
+    "category": "Les Gaulois",
+    "dimensions": "15 cm",
+    "handmade": true
+  },
+  {
+    "id": 3,
+    "slug": "idefix",
+    "name": "Idéfix",
+    "description": "Le fidèle compagnon à quatre pattes d'Obélix. Une adorable figurine pour les amoureux des animaux.",
+    "price": 24.90,
+    "image": "/assets/images/products/idefix.svg",
+    "category": "Les animaux",
+    "dimensions": "8 cm",
+    "handmade": true
+  },
+  {
+    "id": 4,
+    "slug": "panoramix",
+    "name": "Panoramix",
+    "description": "Le druide du village et gardien de la recette de la potion magique. Une pièce incontournable de toute collection.",
+    "price": 44.90,
+    "image": "/assets/images/products/panoramix.svg",
+    "category": "Les Gaulois",
+    "dimensions": "13 cm",
+    "handmade": true
+  },
+  {
+    "id": 5,
+    "slug": "assurancetourix",
+    "name": "Assurancetourix",
+    "description": "Le barde du village ! Une figurine pleine de caractère pour les collectionneurs.",
+    "price": 34.90,
+    "image": "/assets/images/products/assurancetourix.svg",
+    "category": "Les Gaulois",
+    "dimensions": "11 cm",
+    "handmade": true
+  },
+  {
+    "id": 6,
+    "slug": "abraracourcix",
+    "name": "Abraracourcix",
+    "description": "Le chef du village gaulois, porté fièrement sur son bouclier. Une figurine pleine de personnalité.",
+    "price": 54.90,
+    "image": "/assets/images/products/abraracourcix.svg",
+    "category": "Les Gaulois",
+    "dimensions": "14 cm",
+    "handmade": true
+  }
+]
