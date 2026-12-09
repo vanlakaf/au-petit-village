@@ -40,7 +40,7 @@ npm run build
 
 Logo :
 public/assets/images/logo.svg
-Dimensions prévues : 153 x 15 pixels.
+Dimensions prévues : 60 x 60 pixels.
 
 Favicon :
 public/assets/images/favicon.svg
