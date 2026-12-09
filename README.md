@@ -56,8 +56,4 @@ public/assets/data/products.json
 Photographies :
 public/assets/images/products/
 
-Le formulaire de contact prépare un email via le logiciel
-de messagerie. Aucun serveur d'envoi n'est configuré.
-
-Les personnages et l'univers Astérix sont la propriété
-de leurs ayants droit. Projet non affilié officiellement.
+Le formulaire de contact prépare un email via le logiciel de messagerie. Aucun serveur d'envoi n'est configuré.
