@@ -8,7 +8,7 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
   template: `
     <header class="header">
       <a routerLink="/" class="logo" aria-label="Accueil">
-        <img src="/assets/images/logo.svg" alt="Au petit village">
+        <img src="/assets/images/logo.png" alt="Au petit village">
       </a>
 
       <button class="menu-toggle"
@@ -41,8 +41,8 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
       z-index:10;
     }
     .logo img {
-      width:153px;
-      height:15px;
+      width:60px;
+      height:60px;
       object-fit:contain;
     }
     nav { display:flex; gap:35px; }
